@@ -8,10 +8,10 @@ Nesse caso evidencia-se o oitavo desperdício, temos um problema conhecido que �
 
 O Problema de Skill ronda todos os setores e é observados no trabalhador, gestor, etc.
 
-falar sobre skill
-------
+## falar sobre skill
 
-falar sobre o problema
+
+## falar sobre o problema
 
 
 E se há um consenso quanto à existência de desperdício de mão-de-obra e recursos, existe também grandes diferenças quanto às formas de se quantificar este desperdício. No caso dos recursos o processo de quantificação torna-se mais fácil. Para uma melhor abordagem do tema precisamos de uma definição clara sobre o que seria o desperdício da mão-de-obra e sobre um caminho padronizado para sua mensuração. Assim sendo, propor alguns tópicos:
@@ -21,11 +21,10 @@ E se há um consenso quanto à existência de desperdício de mão-de-obra e rec
 
 Para entender o consumo de mão-de-obra entendamos associar a eficiência em se transformar tal recurso físico em serviços/produtos. Matematicamente teríamos uma expressão onde a Mão de obra = quantidade de serviço x produtividade assim sendo maiores consumos de mão-de-obra ocorrem em função de decréscimo na eficiência no uso
 do recurso (piorando a produtividade) ou aumento da quantidade de serviço e desperdício.
------
 
-sopre possiveis soluções
 
-------
+## sopre possiveis soluções
+
 ### Em edição
 
 
