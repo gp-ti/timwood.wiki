@@ -23,7 +23,11 @@ Tipo de Perda: sentido pelo qual é um desperdício.
    - _Nota de Leitura_:
       - Funcionalidades adicionais envolvendo usabilidade/UX/Interfaces em geral são pouco exploradas nos BBPs e geram um esforço significativo dentro do escopo do projeto.   
 - movimento (moviment): trabalhar em múltiplas tarefas (ou em múltiplas equipes ou projetos). Interrupções e reorientação do trabalho gera desperdício. 
+   - Se houve atribuição de mais de uma tarefa para algum recurso, quão difícil foi para o recurso trabalhar com múltiplas tarefas?
+   - Com que frequência as pessoas tiveram de suspender uma tarefa própria para ajudar outros com outras tarefas? Quanto isto atrapalhou o trabalho próprio?
 - espera (wait): 
+   - Por que coisas ou pessoas foi preciso esperar?
+   - Por que tipo de coisa foi necessário esperar mais? Quanto tempo foi esperado?
 - transporte (transport):
 - defeitos (defects): um defeito pequeno descoberto após semanas é mais caro de ser resolvido do que um defeito grande descoberto em minutos.
    
@@ -35,5 +39,4 @@ Tipo de Perda: sentido pelo qual é um desperdício.
 5. Dar poder à equipe
 6. Construir mantendo a unidade e integridade do produto
 7. Visão do todo
-
 
