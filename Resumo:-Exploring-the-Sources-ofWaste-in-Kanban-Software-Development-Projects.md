@@ -6,6 +6,15 @@ _muri_: sobrecarga.
 Tipo de Perda: sentido pelo qual é um desperdício.  
 - estoque (inventory): trabalho parcialmente terminado. Amarra recursos. Não garante que o resultado final vai agregar valor ao produto do cliente.   
    - Alguém teve uma segunda tarefa atribuída antes do término de uma primeira tarefa?
+   - Quais foram os motivos desta atribuição de tarefas simultâneas?
+   - Este tipo de desperdício acarreta outros desperdícios como movimento: troca de tarefas.
+   - Causas:
+      - Dependência entre tarefas: a tarefa foi atribuída indevidamente, dependia do término de outra tarefa que ainda não havia sido concluída.
+      - Direcionamento da tarefa para outro recurso mais experiente: a tarefa foi iniciada e teve que ser direcionada para um recurso mais experiente.
+   - Procedimento: controlar o "trabalho em progresso" (work in progress - WIP). Apenas 2 tarefas poderiam ser atribuídas a um recurso ao mesmo tempo.
+   - _Notas de Leitura_: 
+      - Perdas por "estoque" e "espera": a organização do trabalho dentro da equipe foi prejudicada pela desorganização do trabalho do cliente. O cliente atribuiu mais de uma tarefa para o mesmo recurso gerando perdas por "estoque" e "espera" por parte da equipe do projeto.
+   
 - processos adicionais (over processing): trabalho desnecessário que consume recursos e não agrega valor ao cliente.   
 - funcionalidades extras (over production): consome recursos para produzir, para rastrear, integrar, testar, etc.
 - movimento (moviment): trabalhar em múltiplas tarefas (ou em múltiplas equipes ou projetos). Interrupções e reorientação do trabalho gera desperdício. 
