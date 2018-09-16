@@ -16,7 +16,12 @@ Tipo de Perda: sentido pelo qual é um desperdício.
       - Perdas por "estoque" e "espera": a organização do trabalho dentro da equipe foi prejudicada pela desorganização do trabalho do cliente. O cliente atribuiu mais de uma tarefa para o mesmo recurso gerando perdas por "estoque" e "espera" por parte da equipe do projeto.
    
 - processos adicionais (over processing): trabalho desnecessário que consume recursos e não agrega valor ao cliente.   
+   - Quais processos desnecessários estavam presentes no projeto na sua opinião?
+   - Que tipo de processo foi eliminado com o uso de kanban?  
 - funcionalidades extras (over production): consome recursos para produzir, para rastrear, integrar, testar, etc.
+   - Foram desenhadas e/ou implementadas quaisquer funcionalidades extras que o cliente não solicitou?
+   - _Nota de Leitura_:
+      - Funcionalidades adicionais envolvendo usabilidade/UX/Interfaces em geral são pouco exploradas nos BBPs e geram um esforço significativo dentro do escopo do projeto.   
 - movimento (moviment): trabalhar em múltiplas tarefas (ou em múltiplas equipes ou projetos). Interrupções e reorientação do trabalho gera desperdício. 
 - espera (wait): 
 - transporte (transport):
@@ -30,6 +35,5 @@ Tipo de Perda: sentido pelo qual é um desperdício.
 5. Dar poder à equipe
 6. Construir mantendo a unidade e integridade do produto
 7. Visão do todo
-
 
 
